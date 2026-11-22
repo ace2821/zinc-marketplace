@@ -1,0 +1,11 @@
+/* Zinc Launcher theme — "Midnight Lime": deep ink surface with a zesty lime accent.
+   Overrides only the accent tokens defined in Zinc Launcher's tokens.css. */
+:root {
+  --accent: #8fd14f;
+  --accent-hover: #a6e06a;
+  --accent-press: #74b53c;
+  --accent-soft: rgba(143, 209, 79, 0.14);
+  --accent-line: rgba(143, 209, 79, 0.38);
+  --on-accent: #0a1404;
+  --glow-primary: rgba(143, 209, 79, 0.10);
+}
