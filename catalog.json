@@ -39,6 +39,19 @@
       "sha256": "03b7627b89072cd52700b117eda9720b79f9f3a2b700df52437cef6c966019a5",
       "previewUrl": null,
       "games": null
+    },
+    {
+      "id": "theme-midnight-lime",
+      "type": "theme",
+      "name": "Midnight Lime",
+      "author": "ace2821",
+      "description": "Deep ink surface with a zesty lime accent — a high-contrast alternative to Ember for people who like green.",
+      "version": "1.0.0",
+      "minLauncherVersion": "1.2.0",
+      "installUrl": "https://raw.githubusercontent.com/ace2821/zinc-marketplace/main/themes/midnight-lime.css",
+      "sha256": "dc95d8ca2d1c300174fcb052d58738129f6b53bff45aae439a65a5834d22bea5",
+      "previewUrl": null,
+      "games": null
     }
   ]
 }
